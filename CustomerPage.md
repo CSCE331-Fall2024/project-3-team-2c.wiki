@@ -11,7 +11,7 @@ The CustomerPage component serves as the main interface for customers to interac
 ```
 <CustomerPage />
 ```
-This component manages the state for the selected category, shopping cart, and recent orders. It includes several helper functions like handleGridClick, handleCartClick, and addComboToCart to handle user interactions and updates the UI accordingly.
+This component manages the state for the selected category, shopping cart, and recent orders. It includes several helper functions like handleGridClick, handleCartClick, and addComboToCart to handle user interactions and updates the UI accordingly. It calls on the MenuBar, EntreesPage, DrinksPage, CustomerCart, and PreviousOrders component depending on the user selection.
 
 ### Functions:
 * handleGridClick: Sets the selected category when a category grid item is clicked.
