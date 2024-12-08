@@ -1,5 +1,3 @@
-# MenuBoard Component Wiki
-
 ### Overview
 The `MenuBoard` component is a React functional component that displays a visually appealing, static menu board. It organizes menu items into categories such as Sides, Entrees, Appetizers, and Drinks. Each category is presented as a styled card containing individual menu items with their respective names, prices, and images. The component features a fixed background image and employs responsive design principles to ensure optimal display across various screen sizes.
 
