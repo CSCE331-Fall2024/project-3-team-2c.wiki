@@ -4,7 +4,7 @@ The CustomerPage component serves as the main interface for customers to interac
 ### Key Features:
 * Category Selection: Allows users to choose from categories such as bowls, plates, drinks, and sides.
 * Cart Management: Users can view, add, and remove items from the shopping cart.
-* Recent O* rders: Displays recent orders based on user interactions.
+* Recent Orders: Displays recent orders based on user interactions.
 * Dynamic Views: The page renders different views like the SelectionPage, DrinksPage, and CustomerCart depending on the selected category and cart state.
 
 ### Usage:
