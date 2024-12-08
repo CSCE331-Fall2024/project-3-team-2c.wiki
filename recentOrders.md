@@ -2,10 +2,12 @@
 <body>
 <!--StartFragment--><h2>Container Component</h2><h3>Overview</h3><p>The <code>Container</code> component is a React functional component that fetches and displays menu items based on provided main and side list IDs, as well as a size type associated with a container. It leverages <strong>tRPC</strong> for data fetching, <strong>TypeScript</strong> for type safety, and <strong>Tailwind CSS</strong> for styling. Additionally, it includes functionality to reorder items by adding a combo to the cart.</p><h3>Props</h3><p>The <code>Container</code> component accepts the following props:</p>
 
-mainList: An array of IDs representing the main menu items.
-sideList: An array of IDs representing the side menu items.
-sizeId: The ID representing the size type associated with the container.
-addComboToCart(): A function to add the selected combo to the cart, accepting a combo name and a record of combo items.
+The Container component accepts the following props:
+
+mainList (number[]): An array of IDs representing the main menu items.
+sideList (number[]): An array of IDs representing the side menu items.
+sizeId (number): The ID representing the size type associated with the container.
+addComboToCart ((comboName: string, comboItems: Record<string, { id: number; name: string }[]>) => void): A function to add the selected combo to the cart, accepting a combo name and a record of combo items.
 
 <h4>Type Definitions</h4><pre class="!overflow-visible"><div class="contain-inline-size rounded-md border-[0.5px] border-token-border-medium relative bg-token-sidebar-surface-primary dark:bg-gray-950"><div class="flex items-center text-token-text-secondary px-4 py-2 text-xs font-sans justify-between rounded-t-md h-9 bg-token-sidebar-surface-primary dark:bg-token-main-surface-secondary select-none">typescript</div><div class="sticky top-9 md:top-[5.75rem]"><div class="absolute bottom-0 right-2 flex h-9 items-center"><div class="flex items-center rounded bg-token-sidebar-surface-primary px-2 font-sans text-xs text-token-text-secondary dark:bg-token-main-surface-secondary"><span class="" data-state="closed"><button class="flex gap-1 items-center select-none py-1"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-sm"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg>Copy code</button></span></div></div></div><div class="overflow-y-auto p-4" dir="ltr"><code class="!whitespace-pre hljs language-typescript">{
   <span class="hljs-attr">addComboToCart</span>: <span class="hljs-function">(<span class="hljs-params">
